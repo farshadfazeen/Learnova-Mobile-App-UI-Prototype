@@ -1,192 +1,163 @@
-# Learnova — Mobile E-Learning UI/UX Prototype
+<div align="center">
 
-A complete **mobile e-learning UI/UX project** designed in Figma, covering the full design process from user research and experience planning to wireframes, iterative interface development, usability testing, and a high-fidelity interactive prototype.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:6366F1,100:A78BFA&height=230&section=header&text=Learnova&fontSize=60&fontColor=FFFFFF&fontAlignY=38&desc=Mobile%20E-Learning%20UI%2FUX%20Design&descAlignY=60&descSize=19" width="100%" alt="Learnova" />
 
-Learnova is designed to provide students with a clean, accessible, and engaging learning experience where they can discover courses, manage their learning, track progress, attend live sessions, earn certificates, and interact with learning-focused features from one mobile platform.
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![UI Design](https://img.shields.io/badge/UI_Design-6366F1?style=for-the-badge)
+![UX Research](https://img.shields.io/badge/UX_Research-8B5CF6?style=for-the-badge)
+![Prototyping](https://img.shields.io/badge/Prototyping-312E81?style=for-the-badge)
 
----
+![Status](https://img.shields.io/badge/Status-Completed-success?style=flat-square)
+![Platform](https://img.shields.io/badge/Platform-Mobile-6366F1?style=flat-square)
+![Design](https://img.shields.io/badge/Design-High_Fidelity-8B5CF6?style=flat-square)
+![Testing](https://img.shields.io/badge/User_Testing-Completed-success?style=flat-square)
 
-## Try the Interactive Prototype
+### Discover. Learn. Grow.
 
-### ▶️ Live Clickable Prototype
+A mobile e-learning UI/UX design project covering user research, experience planning, interface design, usability testing and interactive prototyping.
 
-Experience the working mobile prototype directly in Figma:
+<a href="https://www.figma.com/proto/gk0QgDptApJy32mM0S0Dq2/Learnova-Mobile-App-UI-Prototype?node-id=2-2&t=Y4xnqIn1rys3zYkA-1">
+  <img src="https://img.shields.io/badge/Launch-Interactive_Prototype-6366F1?style=for-the-badge&logo=figma&logoColor=white" alt="Interactive Prototype" />
+</a>
 
-[Launch Learnova Interactive Prototype](https://www.figma.com/proto/gk0QgDptApJy32mM0S0Dq2/Learnova-Mobile-App-UI-Prototype?node-id=2-2&t=Y4xnqIn1rys3zYkA-1)
+<a href="https://www.figma.com/design/gk0QgDptApJy32mM0S0Dq2/Learnova-Mobile-App-UI-Prototype?node-id=2-2&t=Y4xnqIn1rys3zYkA-1">
+  <img src="https://img.shields.io/badge/View-Figma_Design_File-312E81?style=for-the-badge&logo=figma&logoColor=white" alt="Figma Design File" />
+</a>
 
-The prototype includes connected screens and interactions that demonstrate the intended navigation and user experience of the application.
+</div>
 
-### 🎨 Full Figma Design File
+## Project Preview
 
-Explore the complete UX/UI design process:
+<div align="center">
 
-[Open Learnova Figma Design File](https://www.figma.com/design/gk0QgDptApJy32mM0S0Dq2/Learnova-Mobile-App-UI-Prototype?node-id=2-2&t=Y4xnqIn1rys3zYkA-1)
+<a href="https://www.figma.com/proto/gk0QgDptApJy32mM0S0Dq2/Learnova-Mobile-App-UI-Prototype?node-id=2-2&t=Y4xnqIn1rys3zYkA-1">
+  <img width="90%" alt="Learnova Mobile Application Interface" src="https://github.com/user-attachments/assets/9b3f1976-84fc-4956-8e8d-ef3e3d03827c" />
+</a>
 
-The design file includes:
+**[Explore the Interactive Prototype](https://www.figma.com/proto/gk0QgDptApJy32mM0S0Dq2/Learnova-Mobile-App-UI-Prototype?node-id=2-2&t=Y4xnqIn1rys3zYkA-1)**
 
-- User Persona
-- User Journey Map
-- Empathy Map
-- User Flow / Flowchart
-- Information Architecture
-- Wireframes
-- UI iterations
-- High-fidelity screens
-- Prototype connections
-- Final refined interface
+</div>
 
----
+## Overview
 
-## Preview
+Learnova is a mobile e-learning application concept designed to help students discover courses, manage their studies, track progress and access learning resources.
 
-<p align="center">
-  <img width="80%" alt="Learnova Mobile App UI Prototype" src="https://github.com/user-attachments/assets/9b3f1976-84fc-4956-8e8d-ef3e3d03827c" />
-</p>
+The project covers the complete UI/UX design process, including research, user personas, empathy mapping, journey mapping, information architecture, wireframes, interface iterations and usability testing.
 
-> The image above provides a preview only. The complete application flow and all screens can be explored through the interactive Figma prototype.
+The final deliverable is a completed high-fidelity interactive Figma prototype.
 
----
+## Application Features
 
-## Project Overview
+| Feature | Description |
+|---|---|
+| Splash & Onboarding | Introduction to the learning platform |
+| Authentication | Login and account access interface |
+| Home | Personalised learning dashboard |
+| Course Discovery | Browse and explore available courses |
+| Course Details | View course information and learning content |
+| Video Learning | Dedicated course video interface |
+| Live Sessions | Scheduled interactive learning sessions |
+| My Learning | Manage active courses and learning progress |
+| Study Schedule | Organise learning activities |
+| Clips | Short-form educational content |
+| NovaAI | Smart-learning assistant interface concept |
+| Streaks | Learning activity and streak tracking |
+| Certificates | View learning achievements |
+| Notifications | Course updates and learning reminders |
+| Premium Plans | Monthly and yearly subscription interfaces |
+| Payments | Subscription and payment interface |
+| Profile | Personal account information |
+| Settings | Account and application preferences |
 
-**Learnova** is a fictional e-learning mobile application created to provide students with a structured and engaging online learning experience.
+## Design Tools
 
-The design focuses on making it easy for users to:
+<div align="center">
 
-- Discover courses
-- Enrol in learning content
-- Continue ongoing courses
-- Watch course videos
-- Attend live learning sessions
-- Track learning progress
-- View schedules
-- Maintain learning streaks
-- Receive certificates
-- Manage subscriptions and payments
-- Access notifications
-- Manage their profile and settings
+<img src="https://skillicons.dev/icons?i=figma,github&theme=dark" alt="Design Tools" />
 
-The goal was not only to create visually polished screens, but to design a complete experience based on user needs, behaviour, usability, accessibility, feedback, and testing.
+</div>
 
----
+| Tool | Purpose |
+|---|---|
+| Figma | UI design, wireframes and interactive prototyping |
+| Draw.io | User flows and information architecture |
+| Google Forms | User feedback collection |
+| Google Fonts | Interface typography |
+| Material Symbols | Interface iconography |
+| PhotoRoom | Image asset preparation |
+| Pexels | Educational imagery |
+| GitHub | Project documentation and design file distribution |
 
 ## UX Design Process
 
-The Learnova project follows a complete user-centred design process.
+```mermaid
+flowchart TD
+    A[User Research] --> B[User Persona]
+    B --> C[Empathy Mapping]
+    C --> D[User Journey Mapping]
+    D --> E[Information Architecture]
+    E --> F[User Flow]
+    F --> G[Wireframes]
+    G --> H[Initial UI Design]
+    H --> I[Interactive Prototype]
+    I --> J[Usability Testing]
+    J --> K[Feedback Analysis]
+    K --> L[Design Refinement]
+    L --> M[Final Prototype]
 
-```text
-User Research
-      ↓
-User Persona
-      ↓
-Empathy Map
-      ↓
-User Journey
-      ↓
-Information Architecture
-      ↓
-User Flow
-      ↓
-Wireframes
-      ↓
-Initial UI Design
-      ↓
-Interactive Prototype
-      ↓
-End-User Testing
-      ↓
-Feedback Analysis
-      ↓
-UI Iterations
-      ↓
-Final High-Fidelity Prototype
+    style A fill:#312E81,color:#fff,stroke:#818CF8
+    style G fill:#4338CA,color:#fff,stroke:#818CF8
+    style I fill:#6366F1,color:#fff,stroke:#A5B4FC
+    style J fill:#7C3AED,color:#fff,stroke:#C4B5FD
+    style M fill:#15803D,color:#fff,stroke:#4ADE80
 ```
 
-This process helped ensure that design decisions were based on how users would actually interact with the application rather than focusing only on appearance.
+## User Research
 
----
+The research stage focused on understanding the needs and behaviour of mobile learners.
 
-## User Persona
+| Research Area | Focus |
+|---|---|
+| User Persona | Learning goals, expectations and motivations |
+| Empathy Map | User thoughts, feelings, frustrations and behaviour |
+| User Journey | Learning activities and interaction stages |
+| Accessibility | Readability, navigation and interface clarity |
+| User Feedback | Identifying usability issues and improvements |
 
-A user persona was developed to represent the target learner and guide design decisions throughout the project.
-
-The persona helped identify areas such as:
-
-- Learning goals
-- User expectations
-- Motivations
-- Frustrations
-- Digital behaviour
-- Accessibility needs
-- Preferred learning experience
-
-Design decisions were then evaluated against these user needs.
-
----
-
-## Empathy Mapping
-
-An empathy map was created to better understand the learner from several perspectives.
-
-The process considered what the user may:
-
-- Think
-- Feel
-- See
-- Hear
-- Say
-- Do
-
-It also helped identify user pains and goals.
-
-This provided additional context when designing navigation, course discovery, progress tracking, and other learning features.
-
----
+Research findings informed the navigation, content structure and interface design.
 
 ## User Journey
 
-The User Journey Map documents how a learner moves through the Learnova experience.
+```mermaid
+flowchart TD
+    A[Open Learnova] --> B[Onboarding]
+    B --> C[Login]
+    C --> D[Home]
+    D --> E[Discover Courses]
+    E --> F[Course Details]
+    F --> G[Start Learning]
+    G --> H[Track Progress]
+    H --> I[Complete Course]
+    I --> J[View Certificate]
 
-It considers the user's interaction from entering the application through activities such as:
-
-```text
-Open App
-   ↓
-Onboarding
-   ↓
-Login
-   ↓
-Explore Home
-   ↓
-Discover Course
-   ↓
-View Course Details
-   ↓
-Start Learning
-   ↓
-Track Progress
-   ↓
-Complete Learning
-   ↓
-Receive Certificate
+    style A fill:#312E81,color:#fff,stroke:#818CF8
+    style D fill:#6366F1,color:#fff,stroke:#A5B4FC
+    style G fill:#7C3AED,color:#fff,stroke:#C4B5FD
+    style J fill:#15803D,color:#fff,stroke:#4ADE80
 ```
 
-The journey helped identify possible friction points and areas where the experience could be simplified.
-
----
-
 ## Information Architecture
-
-The application's information architecture was planned before completing the final interface.
-
-The structure organises the platform into clear sections so users can quickly understand where different features belong.
-
-Major areas include:
 
 ```text
 Learnova
 │
+├── Authentication
+│   ├── Splash Screen
+│   ├── Onboarding
+│   └── Login
+│
 ├── Home
+│
 ├── Courses
 │   ├── Course Discovery
 │   ├── Premium Courses
@@ -194,395 +165,97 @@ Learnova
 │   ├── Course Videos
 │   └── Live Sessions
 │
-├── Clips
 ├── My Learning
-│   ├── Progress
-│   └── Schedule
+│   ├── Learning Progress
+│   └── Study Schedule
 │
-├── Certificates
-├── Streaks
-├── Notifications
+├── Clips
 ├── NovaAI
+├── Streaks
+├── Certificates
+├── Notifications
+│
 ├── Profile
-│   └── Payments
+│   └── Subscription & Payments
 │
 └── Settings
 ```
 
-The information architecture helps keep the large number of features organised without making navigation unnecessarily complicated.
+## Interface Development
 
----
+### Wireframes
 
-## User Flow
+Low-fidelity wireframes were used to establish screen layouts, content hierarchy, navigation and the placement of interactive elements.
 
-A complete user flow was created to map how users move between important actions and screens.
+### UI Design
 
-This includes flows for:
+The interface was developed around consistent visual components, readable typography, appropriate spacing and clear navigation.
 
-- Starting the application
-- Completing onboarding
-- Logging in
-- Navigating the home page
-- Discovering courses
-- Viewing course details
-- Watching learning content
-- Accessing live sessions
-- Tracking learning
-- Viewing certificates
-- Managing profile information
-- Managing payments
-- Accessing settings
+### High-Fidelity Design
 
-The flowchart helped identify navigation problems before the high-fidelity interface was completed.
+The final mobile screens incorporate refined layouts, visual assets, icons, typography and interactive components.
 
----
+### Interactive Prototyping
 
-## Wireframing
+Figma prototype connections simulate the intended mobile application experience through screen transitions, navigation and button interactions.
 
-Wireframes were created before the final visual design.
+## Design Principles
 
-The wireframing stage focused primarily on:
-
-- Screen structure
-- Content hierarchy
-- Navigation
-- Button placement
-- User actions
-- Information organisation
-
-This allowed the experience to be evaluated before spending time on detailed visual styling.
-
----
-
-## UI Iterations
-
-The application was not designed as a single final version.
-
-Multiple interface iterations were created and refined through:
-
-- Experimentation
-- User feedback
-- Usability observations
-- Navigation improvements
-- Layout adjustments
-- Visual hierarchy improvements
-- Accessibility considerations
-
-Feedback from earlier versions was used to guide later iterations and produce the final interface.
-
----
-
-## Main Screens & Features
-
-The final Learnova prototype contains a broad set of connected mobile screens.
-
-### Splash & Onboarding
-
-The opening experience introduces Learnova and prepares new users before they enter the main application.
-
-This includes:
-
-- Splash screen
-- Onboarding experience
-- Introduction to the learning platform
-
----
-
-### Login
-
-A dedicated login interface provides the entry point into the main Learnova experience.
-
-The screen was designed to keep the authentication experience simple and visually consistent with the rest of the application.
-
----
-
-### Home
-
-The Home page acts as the main learning dashboard.
-
-It provides access to key areas of the platform and helps users quickly continue or discover learning content.
-
----
-
-### Course Discovery
-
-Users can browse learning content across different subjects and explore available courses.
-
-The course experience includes:
-
-- Course cards
-- Course browsing
-- Premium content
-- Course information
-- Course details
-
----
-
-### Course Details
-
-Detailed course screens provide the information needed before beginning a course.
-
-Users can move from course discovery into the actual learning experience without leaving the overall Learnova flow.
-
----
-
-### Course Video
-
-Dedicated learning screens provide an interface for consuming course video content.
-
-The design keeps learning controls and supporting information accessible while maintaining focus on the lesson.
-
----
-
-### Live Sessions
-
-Learnova includes interfaces for scheduled live learning sessions.
-
-This extends the platform beyond self-paced content and supports more interactive learning experiences.
-
----
-
-### My Learning
-
-The My Learning area helps students manage their active learning.
-
-It includes:
-
-- Learning progress
-- Course progress tracking
-- Study schedule
-- Ongoing learning activity
-
----
-
-### Clips
-
-The Clips section provides a more compact and engaging way for users to explore learning-related content.
-
-It introduces a different content format alongside traditional courses.
-
----
-
-### NovaAI
-
-The prototype includes a **NovaAI** area as part of the Learnova experience.
-
-This was designed as an additional smart-learning feature within the wider application interface.
-
----
-
-### Notifications
-
-A dedicated notifications interface keeps students informed about relevant learning activity.
-
-This can support information such as:
-
-- Course updates
-- Learning reminders
-- Live sessions
-- Progress-related information
-
----
-
-### Streaks
-
-The streak system introduces a motivational element to encourage continued learning.
-
-The prototype includes:
-
-- Learning streak tracking
-- Mini calendar
-- Activity visibility
-
-This supports Learnova's engagement-focused design approach.
-
----
-
-### Certificates
-
-Learners can access a dedicated certificate area after completing learning activities.
-
-This provides a clear location for viewing learning achievements.
-
----
-
-### Profile
-
-The Profile area provides access to personal account-related information and additional learner controls.
-
----
-
-### Payments
-
-The prototype includes subscription/payment interfaces covering:
-
-- Monthly plans
-- Yearly plans
-
-These screens are integrated into the wider profile and premium-learning experience.
-
----
-
-### Settings
-
-A dedicated Settings screen gives users access to application and account preferences in a familiar mobile structure.
-
----
-
-## Usability & Accessibility
-
-Learnova was designed around three key goals:
-
-### Usability
-
-The interface aims to make common actions easy to understand and complete.
-
-This includes:
-
-- Clear navigation
-- Consistent components
-- Recognisable icons
-- Logical screen hierarchy
-- Predictable interactions
-
-### Accessibility
-
-Accessibility was considered throughout the design process to make the interface easier to use for a wider range of learners.
-
-Considerations included:
-
-- Readable typography
-- Clear visual hierarchy
-- Understandable navigation
-- Consistent controls
-- Appropriate spacing
-- Visual clarity
-
-### Engagement
-
-The platform includes features intended to encourage continued learning, including:
-
-- Progress tracking
-- Streaks
-- Clips
-- Certificates
-- Live sessions
-- Notifications
-- Course discovery
-
----
-
-## Interactive Prototyping
-
-Figma prototyping was used to connect the individual screens and simulate how the application would behave as a real mobile product.
-
-The interactive prototype demonstrates:
-
-- Screen transitions
-- Navigation flows
-- Button interactions
-- Course exploration
-- Learning navigation
-- Profile navigation
-- Settings flows
-- Connected application screens
-
-### Try It
-
-[Launch Interactive Prototype](https://www.figma.com/proto/gk0QgDptApJy32mM0S0Dq2/Learnova-Mobile-App-UI-Prototype?node-id=2-2&t=Y4xnqIn1rys3zYkA-1)
-
----
-
-## User Testing
-
-The prototype was tested with end users to understand how well the interface matched user expectations.
-
-Testing focused on areas such as:
-
-- Navigation
-- Usability
-- Visual clarity
-- Ease of completing tasks
-- User expectations
-- Engagement
-- Overall interface experience
-
-Feedback was collected and analysed instead of treating the first prototype as the finished product.
-
----
-
-## Feedback-Driven Refinement
-
-Results from user testing were used to refine later versions of the interface.
-
-The process followed:
-
-```text
-Design
-   ↓
-Prototype
-   ↓
-Test
-   ↓
-Collect Feedback
-   ↓
-Identify Issues
-   ↓
-Improve
-   ↓
-Create New Iteration
-```
-
-This iterative workflow allowed the final prototype to evolve from the initial design rather than simply reproducing the first idea.
-
----
-
-## Design Tools
-
-| Tool | Purpose |
+| Principle | Application |
 |---|---|
-| **Figma** | UI design, wireframes, high-fidelity screens and interactive prototyping |
-| **Draw.io** | User flow and information architecture diagrams |
-| **Google Forms** | Collecting end-user feedback |
-| **Google Fonts / Material Symbols** | Typography and interface icons |
-| **PhotoRoom** | Preparing clean image assets |
-| **Pexels** | Course imagery used within interface concepts |
+| User-Centred Design | Interface decisions based on learner needs |
+| Consistency | Reusable visual patterns and controls |
+| Visual Hierarchy | Clear organisation of information |
+| Accessibility | Readable typography and understandable navigation |
+| Usability | Familiar interaction patterns and logical screen flows |
+| Engagement | Learning progress, streaks and achievements |
+| Navigation | Clear access to major application sections |
 
----
+## User Testing & Refinement
 
-## Figma Design File Contents
+The prototype was evaluated through end-user testing and feedback collection.
 
-The complete Figma workspace contains the design work behind Learnova rather than only the final screens.
+Testing focused on:
 
-It includes:
+- Navigation and screen transitions
+- Ease of completing tasks
+- Visual clarity
+- Interface consistency
+- User expectations
+- Learning engagement
+- Overall usability
 
-```text
-Research & UX Planning
-├── Persona
-├── Empathy Map
-├── User Journey
-├── User Flow
-└── Information Architecture
+Feedback was used to identify improvements and refine subsequent design iterations.
 
-Interface Development
-├── Wireframes
-├── Initial Designs
-├── Iterations
-└── Final High-Fidelity Screens
+```mermaid
+flowchart LR
+    A[Design] --> B[Prototype]
+    B --> C[User Testing]
+    C --> D[Feedback]
+    D --> E[Refinement]
+    E --> F[Final Design]
 
-Prototype
-├── Connected Screens
-├── Navigation
-└── Interactive User Flow
+    style A fill:#312E81,color:#fff,stroke:#818CF8
+    style C fill:#6366F1,color:#fff,stroke:#A5B4FC
+    style F fill:#15803D,color:#fff,stroke:#4ADE80
 ```
 
-[Explore Full Design File](https://www.figma.com/design/gk0QgDptApJy32mM0S0Dq2/Learnova-Mobile-App-UI-Prototype?node-id=2-2&t=Y4xnqIn1rys3zYkA-1)
+## Figma Workspace
 
----
+The complete Figma design file contains the research, planning and interface development behind Learnova.
 
-## Repository Contents
+| Section | Contents |
+|---|---|
+| User Research | Persona and empathy map |
+| Experience Planning | User journey, user flow and information architecture |
+| Wireframes | Initial screen layouts |
+| UI Development | Interface designs and iterations |
+| Final Design | High-fidelity mobile screens |
+| Prototype | Connected screens and interactive navigation |
 
-This repository contains the original Figma project file for the Learnova interface.
+[Explore the Complete Figma Workspace](https://www.figma.com/design/gk0QgDptApJy32mM0S0Dq2/Learnova-Mobile-App-UI-Prototype?node-id=2-2&t=Y4xnqIn1rys3zYkA-1)
+
+## Repository Structure
 
 ```text
 Learnova-Mobile-App-UI-Prototype/
@@ -591,68 +264,85 @@ Learnova-Mobile-App-UI-Prototype/
 └── README.md
 ```
 
-The `.fig` file can be imported into Figma to inspect the original design locally.
+| File | Description |
+|---|---|
+| `Learnova.fig` | Original Figma design source file |
+| `README.md` | Project documentation and prototype links |
 
-For the easiest experience, use the online design and interactive prototype links provided above.
+The `.fig` file can be imported into Figma for local access to the original design.
 
----
+## Skills & Concepts Covered
 
-## What I Learned
+| Category | Skills |
+|---|---|
+| UX Research | User research, personas and empathy mapping |
+| UX Planning | User journeys, information architecture and user flows |
+| UI Design | Mobile layouts, typography, icons and visual hierarchy |
+| Wireframing | Low-fidelity interface planning |
+| Prototyping | Interactive navigation and screen transitions |
+| User Testing | Feedback collection and usability evaluation |
+| Design Iteration | Feedback-driven interface improvements |
+| Accessibility | Readability, spacing and interface clarity |
+| Product Design | Feature planning and learning experience design |
 
-This project strengthened my practical understanding of:
+## Project Status
 
-- UX research
-- UI design
-- User-centred design
-- User personas
-- Empathy mapping
-- User journey mapping
-- Information architecture
-- User flows
-- Wireframing
-- High-fidelity interface design
-- Mobile app design
-- Figma
-- Interactive prototyping
-- Usability testing
-- End-user feedback
-- Design iteration
-- Accessibility
-- Visual hierarchy
-- Engagement-focused design
-- Turning user feedback into interface improvements
+| Stage | Status |
+|---|---|
+| User Research | Completed |
+| Persona & Empathy Map | Completed |
+| User Journey | Completed |
+| Information Architecture | Completed |
+| User Flow | Completed |
+| Wireframes | Completed |
+| UI Design | Completed |
+| Interactive Prototyping | Completed |
+| User Testing | Completed |
+| Design Refinement | Completed |
+| Final High-Fidelity Prototype | Completed |
+| Portfolio Documentation | Completed |
 
----
+**Overall Project Status: Completed**
 
-## Academic Context
+## Project Scope
 
-Learnova was developed for **Unit 36: User Experience and Interface Design** as part of a **Higher National Diploma in Computing**.
+Learnova is a completed UI/UX design and interactive prototyping project.
 
-The project required research into UX/UI principles, planning an experience for a target user, creating and testing a user interface concept, developing multiple iterations, analysing user feedback, and evaluating how the final design met its original usability, accessibility, and engagement goals.
-
----
-
-## Developer
-
-**M Farshad**
-
-Software Developer / UI & UX Designer  
-Colombo, Sri Lanka
-
-GitHub: [@farshadfazeen](https://github.com/farshadfazeen)
-
----
+Authentication, payments, video learning, certificates and NovaAI are interface concepts represented within the prototype rather than implemented backend services.
 
 ## Project Links
 
-**Interactive Prototype**  
-[Launch Learnova](https://www.figma.com/proto/gk0QgDptApJy32mM0S0Dq2/Learnova-Mobile-App-UI-Prototype?node-id=2-2&t=Y4xnqIn1rys3zYkA-1)
+| Resource | Link |
+|---|---|
+| Interactive Prototype | [Launch Learnova](https://www.figma.com/proto/gk0QgDptApJy32mM0S0Dq2/Learnova-Mobile-App-UI-Prototype?node-id=2-2&t=Y4xnqIn1rys3zYkA-1) |
+| Figma Design File | [View Complete Design](https://www.figma.com/design/gk0QgDptApJy32mM0S0Dq2/Learnova-Mobile-App-UI-Prototype?node-id=2-2&t=Y4xnqIn1rys3zYkA-1) |
+| Developer GitHub | [farshadfazeen](https://github.com/farshadfazeen) |
+| LinkedIn | [M Farshad](https://www.linkedin.com/in/mfarshad07/) |
 
-**Complete Figma Workspace**  
-[View Design Process & Source](https://www.figma.com/design/gk0QgDptApJy32mM0S0Dq2/Learnova-Mobile-App-UI-Prototype?node-id=2-2&t=Y4xnqIn1rys3zYkA-1)
+<div align="center">
 
----
+## Designer & Developer
 
-## Note
+### M Farshad
 
-This repository is maintained as part of my portfolio and demonstrates the complete UX/UI design process behind Learnova — from understanding the target user and planning the experience to wireframing, prototyping, user testing, iteration, and the final high-fidelity mobile interface.
+**Software Development | UI/UX Design | Full-Stack Development**
+
+<a href="https://github.com/farshadfazeen">
+  <img src="https://img.shields.io/badge/GitHub-farshadfazeen-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+
+<a href="https://www.linkedin.com/in/mfarshad07/">
+  <img src="https://img.shields.io/badge/LinkedIn-M_Farshad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+
+<a href="https://www.figma.com/proto/gk0QgDptApJy32mM0S0Dq2/Learnova-Mobile-App-UI-Prototype?node-id=2-2&t=Y4xnqIn1rys3zYkA-1">
+  <img src="https://img.shields.io/badge/Portfolio-Learnova-6366F1?style=for-the-badge&logo=figma&logoColor=white" alt="Learnova Prototype" />
+</a>
+
+**Learnova | Discover. Learn. Grow.**
+
+Copyright © 2026 M Farshad.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:6366F1,100:A78BFA&height=100&section=footer" width="100%" />
+
+</div>
